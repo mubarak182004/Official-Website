@@ -38,10 +38,12 @@ nav{
     height: 85px;
     width: 90px;
     border-radius: 20px;
-    
+
     
 
 }
+
+
 
 .herobanner img:hover {
     border-color: rgb(14, 15, 15);
@@ -141,6 +143,10 @@ nav{
 
 .btn:hover{
     background: #1D4ED8;
+}
+
+.btn a{
+    text-decoration: none;
 }
 
 .cool{
